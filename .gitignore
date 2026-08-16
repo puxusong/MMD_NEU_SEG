@@ -1,0 +1,24 @@
+# 数据与分析结果（体积大，不入库）
+Datesets/
+analysis_results/
+outputs/
+
+# 权重与训练产物
+*.pth
+checkpoints/
+work_dirs/
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.log
+
+# 系统
+.DS_Store
+Thumbs.db

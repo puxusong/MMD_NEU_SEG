@@ -1,0 +1,21 @@
+# NEU-SEG + MMDetection 实例分割环境
+# 建议 Python 3.8~3.10 + CUDA 对应版本的 PyTorch
+
+# 先安装匹配的 PyTorch，例如:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# 再安装 OpenMMLab 组件:
+#   pip install -U openmim
+#   mim install mmengine
+#   mim install "mmcv>=2.0.0"
+#   mim install mmdet
+
+openmim
+mmengine>=0.10.0
+mmcv>=2.0.0
+mmdet>=3.0.0
+pycocotools
+opencv-python
+numpy
+tqdm
+matplotlib
